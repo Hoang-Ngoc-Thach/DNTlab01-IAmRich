@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "I Am Rich",
+    "slug": "i-am-rich",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios"]
+  }
+}
